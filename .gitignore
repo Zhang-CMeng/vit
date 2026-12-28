@@ -22,3 +22,7 @@ __pycache__/
 *.pdb
 *.log
 *.local.*
+
+/ort/
+/deploy/
+/benchmarks/local/
