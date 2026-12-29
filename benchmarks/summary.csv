@@ -1,0 +1,7 @@
+batch,model,good,fp,fpr_pct,synthetic,fn,fnr_pct,mean_ms
+known,original,18,0,0.0,72,9,12.5,324.73
+known,contrast,18,1,5.56,72,0,0.0,333.23
+unseen,original,18,0,0.0,108,9,8.33,323.0
+unseen,contrast,18,1,5.56,108,13,12.04,320.59
+deployment,before,18,1,5.56,180,13,7.22,705.08
+deployment,after,18,1,5.56,180,13,7.22,483.1
